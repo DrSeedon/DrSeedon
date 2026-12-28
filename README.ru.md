@@ -25,15 +25,15 @@
 | | |
 |---|---|
 | 🎼 **[Orchestra ADE](https://github.com/DrSeedon/orchestra)** | Открытый оркестратор AI-агентов: 4 рантайма под одним контуром (Claude, Codex, Grok, OpenRouter), изоляция агентов через `git worktree`, кросс-ревью другой моделью, 10+ собственных MCP-серверов, 2 600+ автотестов |
-| 🤖 **[100+ AI-агентов в проде](https://seedon.ru)** | Мультиагентная разработка и эксплуатация: коммерческое внедрение — 87 агентов, 8 274 вызова инструментов, массив на 114 млн записей |
+| 🤖 **[87 AI-агентов в проде](https://seedon.ru)** | Мультиагентная разработка и эксплуатация: коммерческое внедрение — 87 агентов, 8 274 вызова инструментов, массив на 114 млн записей |
 | 🔌 **MCP и tool calling** | Идемпотентность, журнал операций, перепроверка результата, классы прав действий, human-in-the-loop |
 | 🗄️ **Данные и RAG** | Пайплайны на 10⁸ записей, гибридный поиск (`bge-m3`), PostgreSQL / SQLite |
-| 🧬 **Контрибуции в AI-рантаймы** | Официальный контрибьютор **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** и **[openai/codex](https://github.com/openai/codex)** — мультиагентная оркестрация и ядро агентных рантаймов |
+| 🧬 **Контрибуции в AI-рантаймы** | Официальный контрибьютор **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** — мультиагентная оркестрация и ядро агентных рантаймов |
 
 ## 📂 Открытый код
 
 - **[orchestra](https://github.com/DrSeedon/orchestra)** — ADE для команды агентов: агентная почта, таск-менеджер с бюджетами, worktree-изоляция, кросс-модельное ревью перед merge
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · **[openai/codex](https://github.com/openai/codex)** — контрибуции в ядро мультиагентных платформ и CLI-рантаймов
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** — контрибуции в ядро мультиагентных платформ
 - **[Claude-Code-Game-Master](https://github.com/DrSeedon/Claude-Code-Game-Master)** — Claude Code как мастер игры: RAG и правила RPG для постоянного приключения
 - **[kesha-tg-bot](https://github.com/DrSeedon/kesha-tg-bot)** — Telegram-бот на Claude Code SDK
 - **[mcp-websearch](https://github.com/DrSeedon/mcp-websearch)** — MCP-сервер: веб-поиск через Perplexity Sonar и генерация изображений

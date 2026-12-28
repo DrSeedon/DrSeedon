@@ -25,15 +25,15 @@ I build production LLM systems: autonomous multi-agent platforms, enterprise too
 | | |
 |---|---|
 | 🎼 **[Orchestra ADE](https://github.com/DrSeedon/orchestra)** | Open-source Agentic Development Environment: 4 runtimes under a unified control plane (Claude, Codex, Grok, OpenRouter), per-agent `git worktree` isolation, automated cross-vendor review before merge, 10+ custom MCP servers, 2,600+ automated tests |
-| 🤖 **[100+ AI Agents in Production](https://seedon.ru)** | Multi-agent engineering and enterprise operations: commercial deployment running 87 agents, 8,274 verified tool calls, and a 114M-record data pipeline |
+| 🤖 **[87 AI Agents in Production](https://seedon.ru)** | Multi-agent engineering and enterprise operations: commercial deployment running 87 agents, 8,274 verified tool calls, and a 114M-record data pipeline |
 | 🔌 **MCP & Tool Calling** | Idempotent tool execution, operation audit logs, post-action verification, permission tiers, and human-in-the-loop escalation |
 | 🗄️ **Data & RAG Pipelines** | 10⁸-record cross-matching pipelines, hybrid dense/sparse search (`bge-m3`), PostgreSQL / SQLite |
-| 🧬 **Upstream AI Harnesses** | Official contributor to **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** and **[openai/codex](https://github.com/openai/codex)** — multi-agent workflow orchestration & core agentic runtime engineering |
+| 🧬 **Upstream AI Harnesses** | Official contributor to **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** — multi-agent workflow orchestration & core agentic runtime engineering |
 
 ## 📂 Open Source
 
 - **[orchestra](https://github.com/DrSeedon/orchestra)** — Agentic Development Environment (ADE) for autonomous engineering teams: agent mail, budget-aware task manager, `git worktree` isolation, and mandatory cross-model review before merge
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · **[openai/codex](https://github.com/openai/codex)** — Upstream contributions to core multi-agent harnesses and CLI runtimes
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** — Upstream contributions to core multi-agent harnesses and workflow engineering
 - **[Claude-Code-Game-Master](https://github.com/DrSeedon/Claude-Code-Game-Master)** — Claude Code as a persistent tabletop RPG Game Master powered by RAG and structured rule engines
 - **[kesha-tg-bot](https://github.com/DrSeedon/kesha-tg-bot)** — 24/7 autonomous Telegram assistant built on the Claude Agent SDK
 - **[mcp-websearch](https://github.com/DrSeedon/mcp-websearch)** — MCP server for real-time web research via Perplexity Sonar and image generation
@@ -74,14 +74,14 @@ Prior to AI engineering — 6 years building Unity games, VR/AR simulators, and 
 | Направление | Описание |
 |---|---|
 | 🎼 **[Orchestra ADE](https://github.com/DrSeedon/orchestra)** | Открытый оркестратор AI-агентов: 4 рантайма под одним контуром (Claude, Codex, Grok, OpenRouter), изоляция агентов через `git worktree`, кросс-ревью другой моделью, 10+ собственных MCP-серверов, 2 600+ автотестов |
-| 🤖 **[100+ AI-агентов в проде](https://seedon.ru)** | Мультиагентная разработка и эксплуатация: коммерческое внедрение — 87 агентов, 8 274 вызова инструментов, массив на 114 млн записей |
+| 🤖 **[87 AI-агентов в проде](https://seedon.ru)** | Мультиагентная разработка и эксплуатация: коммерческое внедрение — 87 агентов, 8 274 вызова инструментов, массив на 114 млн записей |
 | 🔌 **MCP и tool calling** | Идемпотентность, журнал операций, перепроверка результата, классы прав действий, human-in-the-loop |
 | 🗄️ **Данные и RAG** | Пайплайны на 10⁸ записей, гибридный поиск, PostgreSQL / SQLite |
-| 🧬 **Контрибуции в AI-рантаймы** | Официальный контрибьютор **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** и **[openai/codex](https://github.com/openai/codex)** — мультиагентная оркестрация и ядро агентных рантаймов |
+| 🧬 **Контрибуции в AI-рантаймы** | Официальный контрибьютор **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** — мультиагентная оркестрация и ядро агентных рантаймов |
 
 **Открытый код:**
 - **[orchestra](https://github.com/DrSeedon/orchestra)** — ADE для команды агентов: агентная почта, таск-менеджер с бюджетами, worktree-изоляция, кросс-модельное ревью перед merge
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · **[openai/codex](https://github.com/openai/codex)** — контрибуции в ядро мультиагентных платформ и CLI-рантаймов
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** — контрибуции в ядро мультиагентных платформ
 - **[Claude-Code-Game-Master](https://github.com/DrSeedon/Claude-Code-Game-Master)** — Claude Code как мастер игры: RAG и правила RPG для постоянного приключения
 - **[kesha-tg-bot](https://github.com/DrSeedon/kesha-tg-bot)** — Telegram-бот на Claude Code SDK
 - **[mcp-websearch](https://github.com/DrSeedon/mcp-websearch)** — MCP-сервер: веб-поиск через Perplexity Sonar и генерация изображений
